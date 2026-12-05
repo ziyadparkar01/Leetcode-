@@ -18,4 +18,4 @@ Leetcode-/
 
 These are my own solutions, maintained as part of my DSA learning journey.
 
-**GitHub:** [https://github.com/ziyadparkar01](https://github.com/ziyadparkar01)
+**Leetcode:** https://leetcode.com/u/ziyadparkar01/
