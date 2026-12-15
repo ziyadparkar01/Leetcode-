@@ -1,0 +1,16 @@
+class Solution {
+    public int maximum69Number (int num) {
+        String s=Integer.toString(num);
+        char[] chars=s.toCharArray();
+        
+        for (int i=0;i<chars.length;i++) {
+            if (chars[i]=='6') {
+                chars[i]='9';
+                break;
+            }
+        }
+        s=new String(chars);
+        return Integer.parseInt(s);
+    }
+}
+
